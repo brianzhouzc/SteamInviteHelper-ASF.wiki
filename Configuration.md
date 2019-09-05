@@ -94,9 +94,21 @@ Default config is appended to every bot's config file. You can modify them to fi
    ]
 }
 ```
-___
-All options are explained below:
+All options are explained below.
+
+## Universal options
+These are options that defines a set of rules.
+
 ### `ActionPriority`
 This option contains a list that defines the action's priority. When multiple rules matched and produced different actions, SteamInviteHelper will execute the action that have the priority.
 
 Example with default config: The incoming invite matches the rule *`SteamRepScammer`* which returns the action **`block`**. It also matches with the rule *`CommunityBanned`* which returns the action **`none`**. Since **`block`** have the priority over **`none`**, SteamInviteHelper will execute the action **`block`**.
+
+### `PrivateProfile`
+This option defines the action when the user's steam profile is private
+
+### `SteamRepScammer`
+This option defines the action when the user is marked as `Scammer` on [Steamrep.com](http://steamrep.com)
+
+### `SteamLevel`
+This option contains a list that defines the actions when the user's steam level matches with the condition.
